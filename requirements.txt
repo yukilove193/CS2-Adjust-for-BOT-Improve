@@ -1,0 +1,8 @@
+# CS2-Adjust for BOT-Improve 依赖
+# Author: TobyLee
+
+# GUI 主题引擎（必需）
+ttkbootstrap>=2.0
+
+# 打包用（仅构建 exe 时需要）
+pyinstaller>=6.0

@@ -1,0 +1,66 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ── 虚拟环境 ──
+venv/
+ENV/
+env/
+.venv/
+
+# ── PyInstaller ──
+*.spec
+!build_exe.py
+dist/
+build/
+
+# ── 运行时产物 ──
+crash.log
+*.tuner.bak
+*.orig.bak
+diag.txt
+run_out.txt
+run_err.txt
+dbg_out.txt
+dbg_err.txt
+
+# ── 编辑器 ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── 系统 ──
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ── 本地游戏配置（避免误传）──
+*.vpk
+*.kv3
+!docs/**/*.md
+
+# ── 发布包 ──
+*.zip
+
+# ── PyInstaller 单文件版解压残留 ──
+_MEI*
